@@ -1,0 +1,26 @@
+[ {
+  "id" : 1,
+  "title" : "Complete Java assignment",
+  "priority" : "High",
+  "completed" : true
+}, {
+  "id" : 2,
+  "title" : "Read Chapter 5 of Clean Code",
+  "priority" : "Medium",
+  "completed" : false
+}, {
+  "id" : 3,
+  "title" : "Set up GitHub repository",
+  "priority" : "High",
+  "completed" : false
+}, {
+  "id" : 4,
+  "title" : "Review pull requests",
+  "priority" : "Low",
+  "completed" : true
+}, {
+  "id" : 5,
+  "title" : "Prepare presentation slides",
+  "priority" : "Medium",
+  "completed" : true
+} ]
